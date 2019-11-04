@@ -1,15 +1,11 @@
-| Name |        Data Type | Details  | 
-|------               |------------   |----------   |---|----|
-|  USER               |  string       | .  unique        |  
-|  id |               |  integer      | unique, indexed  
-|  email              |  string       | unique         |   
-|  password digest    |  string        | unique          |   
-|  session token      |  string         | unique         |    
 
+| Column Name     | Date Type | Details                   |
+|-----------------|-----------|---------------------------|
+| Id              | integer   | not null, primary key     |
+| username        | string    | not null, indexed, unique |
+| email           | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
+| created at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
-| Name |        Data Type | Details  | 
-|------               |------------   |----------   |---|----|
-|  Post               |  string       | .  index        |  
-|  id |               |  integer      | unique, indexed  
-|  author_id             |  integer       | unique         |   
-  
