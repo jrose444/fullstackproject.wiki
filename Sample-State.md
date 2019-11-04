@@ -1,4 +1,4 @@
-`{
+{
   entities: {
     posts: {
       1: {
@@ -21,9 +21,16 @@
       },
       25: {
         id: 25,
-        name: "Jeremy Rosenberg",      }
+        name: "Jeremy Rosenberg",}
     },
     : 
   },
-  
-}`
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+     Post: ["you must be authorized to make a post'}
+  },
+  session: { currentUserId: 25 }
+}
