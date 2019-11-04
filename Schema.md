@@ -13,7 +13,7 @@ USER
 POSTS
 
 
-| column Name | data type | details                   |
+| Column Name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | title       | string    | not null, indexed, unique |
@@ -23,7 +23,7 @@ POSTS
 Comments
 
 
-| column Name | data type | details               |
+| Column Name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | post_id     | integer   | not null              |
