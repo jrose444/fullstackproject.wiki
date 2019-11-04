@@ -6,4 +6,4 @@
 
    - (main component goes here)
 
--Footer
+- Footer
