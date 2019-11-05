@@ -1,6 +1,5 @@
 > #### USERS
 >
-> - GET /api/users - returns all of the users
 > - GET /api/users/:id - returns show page of a single user, with all of their posts and comments
 > - POST /api/users - sign up
 
@@ -17,7 +16,13 @@
 
 > #### Comments
 >
-> - POST /api/comments/:id - create comment
+> - POST /api/posts/:id/comments - create comment
 > - PATCH /api/comments/:id - Edit Comment
-> - DELETE /api/comments/:id - Update Comment
+> - DELETE /api/comments/:id - Delete Comment
+
+> #### Likes
+>
+> - POST /api/comments/:id/likes - create Like
+> - DELETE /api/likes/:id - Delete Like
+
 
