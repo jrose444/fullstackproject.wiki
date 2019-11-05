@@ -1,37 +1,37 @@
-- Root
+- `Root`
 
-   - App
+   - `App`
 
-       - NavBar
+       - `NavBar`
 
        - (main component goes here)
 
-- Footer
+- `Footer`
 
 /
-Splash
+`Splash`
 
- - /login
+ - `/login`
 
-SessionForm
+`SessionForm`
 
- - /signup
+ - `/signup`
 
-SessionForm
+`SessionForm`
 
- - /feed
+ - `/feed`
 
-PostIndex
+`PostIndex`
 
-PostIndexItem
+   - `PostIndexItem`
 
-- /posts/
+- `/posts/`
 
 PostForm
 
-- /posts/new
+- `/posts/new`
 
 PostEdit
 
-- /posts/:postId/edit
+- `/posts/:postId/edit`
 
