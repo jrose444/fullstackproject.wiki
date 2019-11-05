@@ -17,8 +17,7 @@
 
 > #### Comments
 >
-> - GET /api/comments - gets all comments filtered by a post or user
-> - POST /api/comments/:id - create post
-> - PATCH /api/comments/:id - Edit Post
-> - DELETE /api/comments/:id - Update Post
+> - POST /api/comments/:id - create comment
+> - PATCH /api/comments/:id - Edit Comment
+> - DELETE /api/comments/:id - Update Comment
 
