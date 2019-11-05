@@ -21,26 +21,18 @@ SessionForm
 
  - /feed
 
-ChirpIndex
+PostIndex
 
-ChirpIndexItem
+PostIndexItem
 
- - /users/:userId
 
-ProfileComponent
+- /posts/
 
-ChirpIndex
+PostForm
 
-ChirpIndexItem
+- /posts/:chirpId
 
-- /chirps/new
+PostEdit
 
-ChirpForm
+- /posts/:postId/edit
 
-- /chirps/:chirpId
-
-ChirpShow
-
-- /chirps/:chirpId/edit
-
-ChirpForm
