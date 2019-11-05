@@ -20,6 +20,8 @@ POSTS
 | author_id   | integer   | not null                  |
 | body        | string    | not null                  |
 
+- Author_id references user
+
 Comments
 
 
@@ -30,4 +32,16 @@ Comments
 | author_id   | integer   | not null              |
 | body        | string    | not null              |
 |             |           |                       |
+
+- author_id references the comment's author
+- post_id reference the post the comment is nested under
+
+| Column Name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| comment_id     | integer   | not null              |
+| liker_id       | integer   | not null              |
+
+- comment_id refers to the comment being liked
+- liker_id refers to the person liking the comment
 
