@@ -25,12 +25,11 @@ PostIndex
 
 PostIndexItem
 
-
 - /posts/
 
 PostForm
 
-- /posts/:chirpId
+- /posts/new
 
 PostEdit
 
