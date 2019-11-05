@@ -26,6 +26,14 @@
     },
     : 
   },
+  likes: {
+      11: {
+        id: 11,
+      },
+      25: {
+        id: 25,
+    },
+  },
   ui: {
     loading: true/false
   },
